@@ -9,3 +9,4 @@ homeurl,https://yaya-shiori.github.io/_the_hand_/
 craftman,UkagakaTechTeam
 craftmanurl,https://ukatech.shillest.net/
 languages,ja
+tags,r15,original,non-human,sexual,comedy,communicate,嫌ゴ

@@ -305,7 +305,9 @@ foreach ($b in $balloons) {
 }
 
 # metainfo (https://ukatech.shillest.net/metainfo-standard/): .ukagaka/ is read by web apps from the site, at
-# "metainfo" in ghost/master/descript.txt. It is not in the nar or in the update files (.narignore), so it is copied here.
+# "metainfo" in ghost/master/descript.txt. The standard recommends shipping it in the nar and in the update files too, so
+# .narignore does not exclude it and it is already in the output as an update file. It is copied here as well, so that it
+# is published even if it is excluded from the update files.
 # The folder name starts with ".": actions/upload-pages-artifact v4 would leave it out (v3 keeps it), see auto_deploy.yml.
 foreach ($metaFile in @($files | Where-Object { $_.StartsWith('.ukagaka/', [StringComparison]::OrdinalIgnoreCase) })) {
     $metaTarget = Join-Path $OutDir $metaFile
